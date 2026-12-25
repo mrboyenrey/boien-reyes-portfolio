@@ -9,27 +9,27 @@ export const profile = {
   // Square headshot shown inside the "BR" brand mark (navbar + footer).
   // Served from /public. Delete the file and this line to fall back to the initials.
   photo: 'avatar.png',
-  headline: 'IT Operations & Project Management · Infrastructure, Support & Delivery',
+  headline: 'Custom Web Development · Technical Project Delivery · IT Operations',
   // Rotating roles shown with a typing animation in the hero. The animation is
   // the first thing a visitor reads, so order matters: the two disciplines this
   // portfolio leads with come first and the specialist hats follow. Five entries
   // is the ceiling — each role types, holds for 1.5s and deletes again, so a
   // full cycle is already around 16s before it repeats.
   roles: [
-    'IT Operations',
-    'Project Management',
-    'WordPress Expert',
-    'Automation & AI Expert',
-    'Full Stack Web Development',
+    'Custom Web Development',
+    'Technical Project Delivery',
+    'IT Operations & Infrastructure',
+    'Full-Stack Web Development',
+    'Automation & AI'
   ],
   location: 'Philippines · Remote-friendly',
   availability: 'Open to full-time & contract roles',
   summary:
-    'I keep business systems running and the projects around them on track. That means server, network and hosting administration, monitoring, patching, backups and structured incident response, plus SOP-driven scoping, delivery tracking and stakeholder reporting across remote teams.',
+    'I build and maintain custom web solutions and coordinate the technical work that takes them from requirements through development, deployment and ongoing support. My experience spans full-stack development, hosting and infrastructure, DNS and security, workflow documentation, delivery tracking and collaboration with remote teams.',
   // Verbatim from the résumé's "Professional Summary" section. Rendered in the About panel.
   professionalSummary: [
-    'IT Operations & Web Technology Specialist with 10+ years of remote experience supporting international organizations across the Philippines, Australia, United States, and Canada.',
-    'Experienced in WordPress and full-stack web development, website administration, hosting infrastructure, domain and DNS management, server administration, technical troubleshooting, and UI/UX design. Skilled in PHP, JavaScript, HTML/CSS, MySQL, REST/API-based web services, WordPress, Elementor, Divi, and other CMS platforms. Also experienced with AI and workflow automation tools including OpenAI, Claude, Copilot, Zapier, n8n, and Make.',
+    'Web technology and IT operations specialist with 10+ years of remote experience supporting international organizations across the Philippines, Australia, the United States and Canada.',
+    'Experienced in custom web development, website administration, hosting infrastructure, domain and DNS management, server administration, technical troubleshooting and UI/UX design. Skilled in PHP, JavaScript, HTML/CSS, MySQL and REST APIs, with experience across multiple web platforms and content management systems. Also experienced with AI and workflow automation tools including OpenAI, Claude, Copilot, Zapier, n8n and Make.',
   ],
   email: 'mrboyenrey@gmail.com',
   phone: '+63 995 658 9481',
@@ -64,7 +64,7 @@ export const focusAreas = [
   },
   {
     icon: 'layers',
-    title: 'WordPress & Umbraco',
+    title: 'Web Platforms & CMS',
     text: 'Expert-level CMS delivery: custom WordPress themes and plugins, Umbraco document types and Razor views, plus migrations with zero content loss.',
   },
   {
@@ -95,7 +95,7 @@ export const skillGroups = [
     ],
   },
   {
-    title: 'WordPress & CMS',
+    title: 'Web Platforms & CMS',
     icon: 'layers',
     skills: [
       { name: 'WordPress (themes & plugins)', level: 95 },
@@ -797,9 +797,9 @@ export const certifications = [
 // Education: taken from my résumé, independently verifiable.
 export const education = [
   {
-    degree: 'BS Computer Science',
+    degree: 'Computer Science studies (not completed)',
     school: 'Cebu Institute of Technology University',
-    detail: 'Cebu, Philippines',
+    detail: 'Cebu, Philippines · Degree not awarded',
     icon: 'cap',
   },
 ];
