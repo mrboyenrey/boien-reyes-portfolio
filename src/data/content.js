@@ -797,7 +797,7 @@ export const certifications = [
 // Education: taken from my résumé, independently verifiable.
 export const education = [
   {
-    degree: 'Computer Science coursework',
+    degree: 'Attended',
     school: 'Cebu Institute of Technology University',
     detail: 'Cebu, Philippines',
     icon: 'cap',
